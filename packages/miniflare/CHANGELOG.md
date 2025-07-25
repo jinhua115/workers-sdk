@@ -1,5 +1,11 @@
 # miniflare
 
+## 4.20250712.3
+
+### Patch Changes
+
+- [#10058](https://github.com/cloudflare/workers-sdk/pull/10058) [`f8f7352`](https://github.com/cloudflare/workers-sdk/commit/f8f735282bdcab25c90b986ff1ae45e20a4625c2) Thanks [@edmundhung](https://github.com/edmundhung)! - fix: service binding fetch over dev registry should work without host header
+
 ## 4.20250712.2
 
 ### Minor Changes
